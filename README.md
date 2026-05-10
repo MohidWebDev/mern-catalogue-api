@@ -7,7 +7,7 @@
 ## 🔗 Related Repository
 
 This is the **backend** half of a two-part project.
-👉 **Frontend repo:** [mern-catalogue-client](https://github.com/YOUR_USERNAME/mern-catalogue-client)
+👉 **Frontend repo:** [mern-catalogue-client](https://github.com/MohidWebDev/mern-catalogue-client.git)
 
 ---
 
@@ -115,5 +115,5 @@ Base URL: `http://localhost:5050`
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+**Mohid Yaseen**
+GitHub: [@MohidWebDev](https://github.com/MohidWebDev)
